@@ -6,9 +6,9 @@ AI engineer building production agentic systems: multi-agent orchestration, real
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
@@ -25,7 +25,7 @@ AI engineer building production agentic systems: multi-agent orchestration, real
 
 **harness-bus.** A local message bus where different LLM harnesses hand each other tasks. Messages are stored, delivered once, and survive restarts. Remote participants join over authenticated HTTPS, and identity comes from the credential, so senders cannot be forged.
 
-## Selected projects
+## Projects
 
 | Project | What it is |
 |---|---|
