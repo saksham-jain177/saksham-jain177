@@ -1,37 +1,42 @@
+<div align="center">
+
 # Saksham Jain
 
-AI Systems Engineer working across agentic systems, multi-model orchestration, applied ML, and backend engineering.
+AI engineer building production agentic systems: multi-agent orchestration, real-time multimodal applications, and local LLM pipelines.
 
-## Projects
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- **[AI-Agent-based-Deep-Research](https://github.com/saksham-jain177/agentic-deep-research)**  
-  Multi-agent research system for web retrieval, evidence synthesis, source verification, and structured report generation.
+</div>
 
-- **[FastAPI LLM Inference](https://github.com/saksham-jain177/fastapi-llm-inference)**  
-  Modular LLM inference backend combining quantized local models, adaptive routing, retrieval, and observability.
+---
 
-- **[DSPy Compounding Engineering](https://github.com/saksham-jain177/dspy-compounding-engineering)**  
-  Multi-agent engineering workflow with specialized review agents, reusable knowledge, planning, and parallel execution.
+## Professional work
 
-- **[Synthetica Cognitive Sandbox](https://github.com/saksham-jain177/synthetica-cognitive-sandbox)**  
-  Multi-agent simulation exploring emergent behaviour, persistent memory, and agent decision-making.
+- Real-time multimodal AI teammate that joins live meetings and responds in under a second, with per-meeting retrieval and voice activity gating.
+- Multi-tenant agent infrastructure where several models coordinate with access controls between them, over a private network.
+- Document pipelines that run fully local, so sensitive data never leaves the machine. Deterministic guardrails around the model, not prompts alone.
 
-- **[GitBridge](https://github.com/saksham-jain177/GitBridge)**  
-  MCP server connecting AI assistants to GitHub through structured tools for repository discovery and analysis.
+## Currently building
 
-## Technical Focus
+**harness-bus.** A local message bus where different LLM harnesses hand each other tasks. Messages are stored, delivered once, and survive restarts. Remote participants join over authenticated HTTPS, and identity comes from the credential, so senders cannot be forged.
 
-**AI Systems:** Agent orchestration, LLM harnesses, multi-model routing, MCP, RAG, evaluation, context and memory management.
+## Selected projects
 
-**Machine Learning:** PyTorch, LightGBM, PEFT/LoRA, classification, predictive modelling.
+| Project | What it is |
+|---|---|
+| [harness-bus](https://github.com/saksham-jain177/harness-bus) | Append-only ledger with per-participant cursors and at-least-once delivery. Honest wake modes: poll, boundary, inject, spawn. |
+| [Synthetica](https://github.com/saksham-jain177/synthetica-cognitive-sandbox) | A sandbox where agents compete under scarcity and their behaviour is scored. The environment is deterministic. The agents are not. Forked from MiroFish, simulation layer replaced. |
+| [FastAPI LLM Inference](https://github.com/saksham-jain177/fastapi-llm-inference) | Local quantized models behind an API, with routing between models, semantic caching, and metrics on every request. |
+| [Agentic Deep Research](https://github.com/saksham-jain177/agentic-deep-research) | Dual-agent research system with citation grounding, evidence tables, and cost controls per run. |
 
-**Backend & Infrastructure:** Python, FastAPI, PostgreSQL, Redis, Docker, AWS, VPS infrastructure, Tailscale.
+## Focus areas
 
-**Engineering Tools:** Claude Code, Codex, Cursor, DSPy, LangGraph, Ollama, Buzz.
-
-## Beyond Public Repositories
-
-Some of my professional work involves proprietary systems, including multi-model AI architectures, persistent agent fleets, cross-agent communication, and real-time multimodal AI teammates. These projects are not publicly available.
+Agent orchestration and harnesses, model routing and evaluation, retrieval with citation grounding, real-time voice and video, local-first inference.
 
 ## Connect
 
